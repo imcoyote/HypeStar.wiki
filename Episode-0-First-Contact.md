@@ -47,8 +47,10 @@ Après l’installation de git redémarrer Visual studio code. Actuellement il d
 Visual studio indiquera que GitHub demande une authentification. Il suffit de suivre les indications et accorder les autorisations à Visual Studio Code dans GitHub.
 Une fois les autorisation accordée VSC demandera un répertoire local pour recréer la version locale.
 (Il est déconseillé de choisir un répertoire suivi par un logiciel de stockage cloud comme dropbox, google drive ou one drive. Ce genre de logiciel rentrerais en conflit avec Git.)
-Ajouter les plugins
-Je propose les plugins suivants :
+
+##Ajouter les plugins
+
+###Je propose les plugins suivants :
 Debugger for chrome	Debug your JavaScript code in the Chrome browser, or any other target that supports the Chrome Debugger protocol.
 Debugger for Firefox	Debug your web application or browser extension in Firefox
 Git History	View git log, file history, compare branches or commits
