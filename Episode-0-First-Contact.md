@@ -41,7 +41,7 @@ https://git-scm.com/downloads
 L’installation de git propose beaucoup d’option pour personnaliser l’installation mais pour le besoin de ce cours les configurations de base son amplement suffisant. Dis autrement faut cliquer sur « suivant » à toute les fenêtres et à la fin sur « terminer ».
 Après l’installation de git redémarrer Visual studio code. Actuellement il doit présenter dans deux boutons dans l’explorateur de projet : Ouvrir un dossier et Cloner. Dans ce cours il y a déjà un ‘repo’ sur github donc il faut cloner. 
 
-![Interface avec git.](<a href="https://imgbb.com/"><img src="https://i.ibb.co/vz28Pjd/VSCClonepng.png" alt="VSCClonepng" border="0"></a>)
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/vz28Pjd/VSCClonepng.png" alt="VSCClonepng" border="0"></a>
 
  Introduire l’URL suivante dans la petite fenetre en haut au milieux de visual studio : https://github.com/imcoyote/HypeStar
 Visual studio indiquera que GitHub demande une authentification. Il suffit de suivre les indications et accorder les autorisations à Visual Studio Code dans GitHub.
