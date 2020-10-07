@@ -29,7 +29,7 @@ L'objectif final de ce cours est de pouvoir réalisé de façon autonome le fron
 ## HTML/CSS
 Deux langages qui sont unis depuis toujours. Le HTML décrit le contenu d'une page et le CSS décris le style du contenu. (Spoiler JavaScript décrit le comportement du contenus)
 
-#Mise en place
+# Mise en place
 L’outils principale que qui est utilisé dans ce cours est Visual Studio code. Un éditeur de code open source soutenus par Microsoft complétement gratuit. L’éditeur est disponible pour Windows, MacOs ou Linux. Sur le site choisir la dernière version stable. Durant l’installation laisser les choix par défaut.
 https://code.visualstudio.com/
 
@@ -48,9 +48,9 @@ Visual studio indiquera que GitHub demande une authentification. Il suffit de su
 Une fois les autorisation accordée VSC demandera un répertoire local pour recréer la version locale.
 (Il est déconseillé de choisir un répertoire suivi par un logiciel de stockage cloud comme dropbox, google drive ou one drive. Ce genre de logiciel rentrerais en conflit avec Git.)
 
-##Ajouter les plugins
+## Ajouter les plugins
 
-###Je propose les plugins suivants :
+### Je propose les plugins suivants :
 Debugger for chrome	Debug your JavaScript code in the Chrome browser, or any other target that supports the Chrome Debugger protocol.
 Debugger for Firefox	Debug your web application or browser extension in Firefox
 Git History	View git log, file history, compare branches or commits
