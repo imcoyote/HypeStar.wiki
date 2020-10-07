@@ -30,7 +30,8 @@ L'objectif final de ce cours est de pouvoir réalisé de façon autonome le fron
 Deux langages qui sont unis depuis toujours. Le HTML décrit le contenu d'une page et le CSS décris le style du contenu. (Spoiler JavaScript décrit le comportement du contenus)
 
 # Mise en place
-L’outils principale que qui est utilisé dans ce cours est Visual Studio code. Un éditeur de code open source soutenus par Microsoft complétement gratuit. L’éditeur est disponible pour Windows, MacOs ou Linux. Sur le site choisir la dernière version stable. Durant l’installation laisser les choix par défaut.
+L’outils principale que qui est utilisé dans ce cours est Visual Studio code. Un éditeur de code open source soutenus par Microsoft complétement gratuit. L’éditeur est disponible pour Windows, MacOs ou Linux.
+Sur le site choisir la dernière version stable. Durant l’installation laisser les choix par défaut.
 https://code.visualstudio.com/
 
 ![Interface de visual studio code.](https://ibb.co/b7pfFKf)
