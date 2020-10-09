@@ -8,7 +8,7 @@ La documentation officielle du web, supporter par toutes les entreprises importa
 ### https://stackoverflow.com/
 Un site sur le qu'elle plain de personnes ont posées des questions liées à des soucis de programmation. Quasi toujours une autre personne répond.
 ### https://caniuse.com/
-Une base de données qui visualise quel navigateur supporte une fonctionnalité décrite dans les RFC.
+Une base de données qui visualise quel navigateur supporte une fonctionnalité décrite dans les RFC ( Les requests for comments, littéralement « demande de commentaires », sont une série numérotée de documents officiels décrivant les aspects et spécifications techniques d'Internet, ou de différents matériels informatiques.).
 https://www.postman.com/
 Un utilitaire qui permet de faire faire des requêtes vers des service en ligne. Permet d'aider à trouver l'origine d'un bug.
 ### https://swapi.dev/
