@@ -53,6 +53,7 @@ Une fois les autorisation accordée VSC demandera un répertoire local pour recr
 
 ### Je propose les plugins suivants :
 Debugger for chrome
+
 Debug your JavaScript code in the Chrome browser, or any other target that supports the Chrome Debugger protocol.
 
 Debugger for Firefox
@@ -65,6 +66,7 @@ GitHub Pull Requests and Issues
 Pull Request and Issue Provider for GitHub
 
 GitLens — Git supercharged
+
 Supercharge the Git capabilities built into Visual Studio Code — Visualize code authorship at a glance via Git blame annotations and code lens, seamlessly navigate and explore Git repositories, gain valuable insights via powerful comparison commands, and so much more
 
 Todo Tree
